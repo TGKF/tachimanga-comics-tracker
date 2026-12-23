@@ -1,0 +1,10 @@
+.signature-comicstracker/
+.work/
+__pycache__/
+*.p12
+*.jks
+*.keystore
+livraison/depot-https.zip
+pass.txt
+.env
+*.pem

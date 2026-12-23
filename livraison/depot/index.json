@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Tachiyomi: Comics Tracker",
+    "pkg": "eu.kanade.tachiyomi.extension.fr.comicstracker",
+    "apk": "tachiyomi-fr.comicstracker-v1.6.1.apk",
+    "lang": "fr",
+    "code": 106001,
+    "version": "1.6.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Comics Tracker",
+        "lang": "fr",
+        "id": "7468849851372889790",
+        "baseUrl": "https://comics-tracker.net",
+        "versionId": 1
+      }
+    ]
+  }
+]

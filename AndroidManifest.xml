@@ -1,0 +1,13 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="eu.kanade.tachiyomi.extension.fr.comicstracker"
+    android:versionCode="106001" android:versionName="1.6.1">
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34"/>
+    <uses-feature android:name="tachiyomi.extension"/>
+    <application android:label="Tachiyomi: Comics Tracker" android:icon="@mipmap/ic_launcher" android:allowBackup="false">
+        <meta-data android:name="tachiyomi.extension.class" android:value="eu.kanade.tachiyomi.extension.fr.comicstracker.ComicsTracker"/>
+        <meta-data android:name="tachiyomi.extension.nsfw" android:value="0"/>
+        <meta-data android:name="tachiyomix.name" android:value="Comics Tracker"/>
+        <meta-data android:name="tachiyomix.extensionLib" android:value="1.6"/>
+        <meta-data android:name="tachiyomix.contentWarning" android:value="1"/>
+    </application>
+</manifest>
