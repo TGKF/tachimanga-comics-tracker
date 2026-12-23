@@ -12,6 +12,8 @@ VERSION = "1.6.1"
 SOURCE = 7468849851372889790
 APK = "tachiyomi-fr.comicstracker-v"+VERSION+".apk"
 JAR = APK[:-3]+"jar"
+PROJECT = "https://github.com/TGKF/tachimanga-comics-tracker"
+PUBLIC_BASE = "https://raw.githubusercontent.com/TGKF/tachimanga-comics-tracker/main/livraison/depot"
 
 def varint(n):
     value = bytearray()
@@ -34,7 +36,7 @@ def store(base,cert):
     source = field(1,SOURCE)+field(2,NAME)+field(3,"fr")+field(4,SITE)
     ext = (field(1,NAME)+field(2,PKG)+field(3,resources)+field(4,"1.6")+field(5,106001)
            +field(6,VERSION)+field(7,2)+field(8,source))
-    return (field(1,"Comics Tracker FR")+field(2,"CT")+field(3,cert)+field(4,field(1,base))
+    return (field(1,"Comics Tracker FR")+field(2,"CT")+field(3,cert)+field(4,field(1,PROJECT if base==PUBLIC_BASE else base))
             +field(5,icon)+field(101,field(1,ext)))
 
 def generate(base=""):
@@ -62,10 +64,12 @@ def generate(base=""):
               sources=[dict(name=NAME,lang="fr",id=str(SOURCE),baseUrl=SITE,versionId=1)])]
     (target/"index.min.json").write_text(json.dumps(legacy,separators=(",",":")))
     (target/"index.json").write_text(json.dumps(legacy,indent=2))
-    meta = dict(name="Comics Tracker FR",shortName="CT",website=base or SITE,signingKeyFingerprint=cert)
+    meta = dict(name="Comics Tracker FR",shortName="CT",website=PROJECT if base==PUBLIC_BASE else base or SITE,signingKeyFingerprint=cert)
     (target/"repo.json").write_text(json.dumps(dict(meta=meta),indent=2))
     if base:
         (target/"index.pb").write_bytes(gzip.compress(store(base,cert),mtime=0))
+        if base==PUBLIC_BASE:
+            shutil.copyfile(target/"index.pb", ROOT/"index.pb")
         shutil.make_archive(str(OUT/"depot-https"),"zip",target)
         print(base+"/index.pb")
     else:

@@ -2,7 +2,7 @@
 
 Lisez les éditions françaises de [Comics Tracker](https://comics-tracker.net) dans le lecteur intégré de Tachimanga sur iPhone. La source propose le catalogue A–Z, la recherche par titre, les nouveautés, les couvertures et les notes publiques des albums.
 
-**[Télécharger le JAR 1.6.1](./livraison/ComicsTracker-fr-1.6.1.jar)** · [APK alternatif](./livraison/ComicsTracker-fr-1.6.1.apk) · [Guide iPhone](INSTALLATION-IPHONE.md)
+**[Télécharger le JAR 1.6.1](https://raw.githubusercontent.com/TGKF/tachimanga-comics-tracker/main/livraison/ComicsTracker-fr-1.6.1.jar)** · [APK alternatif](https://raw.githubusercontent.com/TGKF/tachimanga-comics-tracker/main/livraison/ComicsTracker-fr-1.6.1.apk) · [Guide iPhone](INSTALLATION-IPHONE.md)
 
 ## Installation sur iPhone
 
@@ -12,13 +12,21 @@ Lisez les éditions françaises de [Comics Tracker](https://comics-tracker.net) 
 
 Un seul fichier suffit. Le fonctionnement du JAR a été confirmé sur iPhone par un utilisateur. L’APK et l’ajout de la boutique restent à tester sur appareil.
 
+## Ajouter la boutique
+
+Pour retrouver l’extension dans Tachimanga, ouvrez **Parcourir → Extensions → + → Boutiques d’extensions → +** puis collez cette adresse.
+
+```text
+https://raw.githubusercontent.com/TGKF/tachimanga-comics-tracker/main/index.pb
+```
+
 ## Choisir une série ou un album
 
 Essayez une recherche sur **Bone**. La fiche de la série présente les numéros dans l’ordre de lecture. Celle d’un tome donne accès à l’album complet avec sa couverture et ses pages supplémentaires. En l’absence de sommaire fiable, la source peut proposer l’album entier.
 
 Projet indépendant, sans affiliation avec Comics Tracker ou Tachimanga. Aucune planche n’est hébergée dans ce dépôt. Utilisez la source uniquement pour les contenus auxquels vous avez le droit d’accéder. Les fonctions de compte et de synchronisation du site ne sont pas incluses.
 
-**[Empreintes SHA-256](livraison/SHA256SUMS.txt)** · [Résultats et limites](VALIDATION.md) · [Architecture](TECHNIQUE.md)
+**[Empreintes SHA-256](livraison/SHA256SUMS.txt)** · [Résultats et limites](VALIDATION.md) · [Architecture](TECHNIQUE.md) · [Signaler un problème](https://github.com/TGKF/tachimanga-comics-tracker/issues)
 
 Pour signaler une erreur, indiquez la version de Tachimanga, la version d’iOS et le titre concerné. Masquez les paramètres des liens temporaires et les données de compte.
 
