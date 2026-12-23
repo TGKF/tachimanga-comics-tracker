@@ -1,16 +1,30 @@
 # Installer Comics Tracker sur iPhone
 
-## Import local
+[English](INSTALLATION-IPHONE.en.md) · [Accueil](README.md#français)
 
-1. Depuis le PC, transférez [ComicsTracker-fr-1.6.1.jar](livraison/ComicsTracker-fr-1.6.1.jar) dans **Fichiers** sur l’iPhone, par exemple via iCloud Drive. Si vous avez transféré l’archive du projet, décompressez-la et ouvrez le dossier **livraison**.
+## Import local recommandé
+
+1. Sur l’iPhone, [téléchargez ComicsTracker-fr-1.6.1.jar](https://github.com/TGKF/tachimanga-comics-tracker/releases/download/v1.6.1/ComicsTracker-fr-1.6.1.jar). Enregistrez-le dans **Fichiers**. Si vous l’avez téléchargé dans Safari, cherchez-le dans **Téléchargements**. Depuis un PC, vous pouvez aussi le transférer par iCloud Drive.
 2. Dans **Tachimanga**, ouvrez **Parcourir → Extensions → +**.
 3. Choisissez **Installer l’extension** et sélectionnez le fichier **.jar**.
 4. Si l’application demande de faire confiance à l’extension, vérifiez l’origine du fichier. Si une empreinte de certificat est affichée, comparez-la à celle indiquée plus bas.
 5. Ouvrez **Parcourir → Sources**, affichez le français et cherchez **Comics Tracker**. Si vous avez filtré le contenu mixte, vérifiez ce filtre.
 
-Si l’import du JAR échoue, utilisez le même menu avec [ComicsTracker-fr-1.6.1.apk](livraison/ComicsTracker-fr-1.6.1.apk). iOS ne lance pas l’APK en tant qu’application autonome. C’est Tachimanga qui l’importe. Les deux fichiers ont le même identifiant et la même clé de signature. Installez un seul des deux.
+Si l’import du JAR échoue, utilisez le même menu avec [ComicsTracker-fr-1.6.1.apk](https://github.com/TGKF/tachimanga-comics-tracker/releases/download/v1.6.1/ComicsTracker-fr-1.6.1.apk). iOS ne lance pas l’APK en tant qu’application autonome. C’est Tachimanga qui l’importe. Les deux fichiers ont le même identifiant et la même clé de signature. Installez un seul des deux.
 
 Cette procédure suit le [guide d’import de Tachimanga](https://tachimanga.app/help/guides/extensions.html). Aucun compte de boutique, serveur local ou ordinateur allumé en permanence n’est nécessaire.
+
+## Installer depuis la boutique du projet
+
+Si le JAR est déjà installé, vous pouvez passer directement à la lecture. Cette autre méthode reste à tester sur iPhone.
+
+1. Ouvrez **Parcourir → Extensions → + → Boutiques d’extensions → +**.
+2. Collez l’adresse ci-dessous et validez l’ajout de la boutique.
+3. Revenez dans **Extensions**, recherchez **Comics Tracker** et touchez **Installer**. Ouvrez ensuite la source dans **Parcourir → Sources**.
+
+```text
+https://raw.githubusercontent.com/TGKF/tachimanga-comics-tracker/main/index.pb
+```
 
 ## Premier essai de lecture
 
@@ -49,4 +63,4 @@ Avec un hébergement HTTPS public de votre choix, lancez **CREER-DEPOT.cmd** sur
 
 Publiez uniquement le contenu du dossier **livraison/depot** à cette adresse en conservant les sous-dossiers. Vérifiez que les fichiers se téléchargent sans connexion et sans page HTML intermédiaire. Copiez l’URL complète affichée par le script, terminée par **/index.pb**. Dans Tachimanga, choisissez **Parcourir → Extensions → + → Boutiques d’extensions → +** et collez cette URL. L’index existant de Keiyoushi peut rester en place.
 
-Pour utiliser la boutique de ce projet, copiez simplement le lien indiqué dans le [README](README.md).
+Pour utiliser la boutique de ce projet, suivez les [étapes ci-dessus](#installer-depuis-la-boutique-du-projet).

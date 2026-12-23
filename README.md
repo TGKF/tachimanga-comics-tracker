@@ -1,65 +1,53 @@
-# Comics Tracker FR pour Tachimanga
+# Comics Tracker FR for Tachimanga
 
-Lisez les éditions françaises de [Comics Tracker](https://comics-tracker.net) dans le lecteur intégré de Tachimanga sur iPhone. La source propose le catalogue A–Z, la recherche par titre, les nouveautés, les couvertures et les notes publiques des albums.
+[English](#english) · [Français](#français) · [v1.6.1](https://github.com/TGKF/tachimanga-comics-tracker/releases/tag/v1.6.1)
 
-**[Télécharger le JAR 1.6.1](https://raw.githubusercontent.com/TGKF/tachimanga-comics-tracker/main/livraison/ComicsTracker-fr-1.6.1.jar)** · [APK alternatif](https://raw.githubusercontent.com/TGKF/tachimanga-comics-tracker/main/livraison/ComicsTracker-fr-1.6.1.apk) · [Guide iPhone](INSTALLATION-IPHONE.md)
+## English
 
-## Installation sur iPhone
+[Comics Tracker](https://comics-tracker.net) adds **French-language comics** to Tachimanga’s built-in reader on iPhone. Search by title, browse new releases and check reader ratings. Open a series to read individual issues, or choose a collected volume to start at the cover.
 
-1. Téléchargez le **JAR** dans l’application Fichiers.
-2. Dans Tachimanga, ouvrez **Parcourir → Extensions → + → Installer l’extension**.
-3. Sélectionnez le JAR puis cherchez **Comics Tracker** dans les sources françaises.
+### Install on iPhone
 
-Un seul fichier suffit. Le fonctionnement du JAR a été confirmé sur iPhone par un utilisateur. L’APK et l’ajout de la boutique restent à tester sur appareil.
+1. On your iPhone, [download the JAR](<https://github.com/TGKF/tachimanga-comics-tracker/releases/download/v1.6.1/ComicsTracker-fr-1.6.1.jar>) and save it to **Files**.
+2. In Tachimanga, open **Browse → Extensions → +**. Choose **Install Extension** and select the `.jar` file.
+3. Go to **Browse → Sources**, enable **French** in the language filter and open **Comics Tracker**. Try searching for **Bone**.
 
-## Ajouter la boutique
+The JAR has been tested on iPhone. If the file is greyed out or the source is missing, see the [iPhone guide](INSTALLATION-IPHONE.en.md).
 
-Pour retrouver l’extension dans Tachimanga, ouvrez **Parcourir → Extensions → + → Boutiques d’extensions → +** puis collez cette adresse.
+### Optional extension repository
+
+To install through Tachimanga’s extension list, go to **Browse → Extensions → + → Extension Repositories → +** and paste the URL below. Find **Comics Tracker** in **Extensions** and tap **Install**. This method still needs testing on iPhone.
 
 ```text
 https://raw.githubusercontent.com/TGKF/tachimanga-comics-tracker/main/index.pb
 ```
 
-## Choisir une série ou un album
+This independent extension does not sync your Comics Tracker account. The repository contains no comic pages. Only access content you have permission to read.
 
-Essayez une recherche sur **Bone**. La fiche de la série présente les numéros dans l’ordre de lecture. Celle d’un tome donne accès à l’album complet avec sa couverture et ses pages supplémentaires. En l’absence de sommaire fiable, la source peut proposer l’album entier.
+---
 
-Projet indépendant, sans affiliation avec Comics Tracker ou Tachimanga. Aucune planche n’est hébergée dans ce dépôt. Utilisez la source uniquement pour les contenus auxquels vous avez le droit d’accéder. Les fonctions de compte et de synchronisation du site ne sont pas incluses.
+## Français
 
-**[Empreintes SHA-256](livraison/SHA256SUMS.txt)** · [Résultats et limites](VALIDATION.md) · [Architecture](TECHNIQUE.md) · [Signaler un problème](https://github.com/TGKF/tachimanga-comics-tracker/issues)
+Avec [Comics Tracker](https://comics-tracker.net), lisez des **comics en français** dans le lecteur intégré de Tachimanga sur iPhone. Recherchez un titre, parcourez les nouveautés et consultez les notes des lecteurs. Ouvrez une série pour lire les numéros un par un, ou choisissez un tome pour commencer à la couverture.
 
-Pour signaler une erreur, indiquez la version de Tachimanga, la version d’iOS et le titre concerné. Masquez les paramètres des liens temporaires et les données de compte.
+### Installer sur iPhone
 
-## Éléments du projet
+1. Sur votre iPhone, [téléchargez le JAR](<https://github.com/TGKF/tachimanga-comics-tracker/releases/download/v1.6.1/ComicsTracker-fr-1.6.1.jar>) et enregistrez-le dans **Fichiers**.
+2. Dans Tachimanga, ouvrez **Parcourir → Extensions → + → Installer l’extension** et sélectionnez le fichier `.jar`.
+3. Dans **Parcourir → Sources**, activez le **français** dans le filtre des langues et ouvrez **Comics Tracker**. Essayez de rechercher **Bone**.
 
-| Chemin | Usage |
-|---|---|
-| [INSTALLATION-IPHONE.md](INSTALLATION-IPHONE.md) | Import et contrôle de lecture |
-| [VALIDATION.md](VALIDATION.md) | Essais, résultats et limites |
-| [TECHNIQUE.md](TECHNIQUE.md) | Architecture, distribution et sources consultées |
-| [livraison](livraison/) | JAR, APK, empreintes et dépôt |
-| [src](src/) | Source Java, catalogue et lecteur |
-| AndroidManifest.xml, res, assets | Métadonnées, icône et licence de minimal-json |
-| build.py, dependencies.json | Compilation et dépendances verrouillées |
-| tests | Contrôles de fonctionnement et de distribution |
-| CREER-DEPOT.cmd, depot.py | Création facultative de la boutique HTTPS |
+Le JAR a été testé sur iPhone. Si le fichier est grisé ou si la source reste introuvable, consultez le [guide iPhone](INSTALLATION-IPHONE.md).
 
-## Recompiler sous Windows 64 bits
+### Boutique d’extensions facultative
 
-Python 3.11 ou supérieur, curl.exe et tar.exe doivent être disponibles. Depuis ce dossier, PowerShell accepte les commandes suivantes.
+Pour installer la source depuis la liste des extensions, ouvrez **Parcourir → Extensions → + → Boutiques d’extensions → +** et collez l’adresse ci-dessous. Recherchez **Comics Tracker** dans **Extensions** et touchez **Installer**. Cette méthode reste à tester sur iPhone.
 
-```powershell
-python -X utf8 build.py --test --no-apk
-python -X utf8 build.py --live --from-jar --no-apk
-python -X utf8 build.py --live --from-jar --modern --no-apk
-python -X utf8 build.py --sweep --from-jar --no-apk
-python -B -X utf8 tests/check_delivery.py
+```text
+https://raw.githubusercontent.com/TGKF/tachimanga-comics-tracker/main/index.pb
 ```
 
-La première commande télécharge au besoin les outils dans le dossier voisin `../.work`, contrôle leurs empreintes SHA-256 puis compile avec le véritable AAR TachiyomiX. Les tests réseau sont facultatifs. Le dernier contrôle utilise un domaine réservé en dossier temporaire, sans publication.
+Cette extension indépendante ne synchronise pas votre compte Comics Tracker. Le dépôt ne contient aucune planche. Accédez uniquement aux contenus que vous avez le droit de lire.
 
-Pour reconstruire et signer les deux formats, utiliser `python -X utf8 build.py --test`. Le script utilise le dossier voisin **privé** `../.signature-comicstracker`. Conservez ce dossier hors ligne et séparé des livrables. Il contient la clé et sa phrase secrète. Il est indispensable pour signer les mises à jour avec la même identité. Ne publiez ni ce dossier ni le cache de travail.
+---
 
-Le dépôt ne contient aucune clé privée. Sur un autre PC, restaurez la clé d'origine pour une mise à jour. Pour une compilation indépendante, travaillez dans une copie avec un dossier livraison vide et sans clé existante. Le script créera alors une nouvelle identité. Ne distribuez pas deux versions différentes sous le même code de version. Avant une nouvelle publication, incrémentez la version et le code dans le manifeste, les deux scripts, les contrôles et les noms de fichiers.
-
-Les paquets officiels de compilation exposent encore les méthodes historiques de HttpSource. Le compilateur signale leur dépréciation. Les tests emploient ces mêmes méthodes et vérifient leur résultat. Voir les [limites de la validation](VALIDATION.md).
+[SHA-256](livraison/SHA256SUMS.txt) · [Report a problem / Signaler un problème](https://github.com/TGKF/tachimanga-comics-tracker/issues) · [Tests](VALIDATION.md) · [Architecture](TECHNIQUE.md) · [Développement](DEVELOPPEMENT.md)
